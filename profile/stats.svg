@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Fabricio Cavalcante&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 78, Total Commits  : 10298, Total PRs: 961, Total Issues: 17, Contributed to (last year): 21</desc>
+        <desc id="descId">Total Stars Earned: 78, Total Commits  : 10309, Total PRs: 961, Total Issues: 17, Contributed to (last year): 21</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 68.32614032474443;
+        stroke-dashoffset: 68.32588760146578;
       }
     }
   
